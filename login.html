@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập - Personal Notes</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #eef2ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .login-box {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            width: 320px;
+            box-shadow: 0 5px 20px #0002;
+        }
+
+        h2 { text-align: center; color: #4f46e5; }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            box-sizing: border-box;
+            border: 1px solid #ddd;
+            border-radius: 7px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #4f46e5;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+
+        #message {
+            color: red;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h2>✦ Personal Notes</h2>
+        <p style="text-align:center">Đăng nhập tài khoản của bạn</p>
+
+        <input id="username" placeholder="Tên đăng nhập">
+        <input id="password" type="password"
+               placeholder="Mật khẩu">
+
+        <button onclick="login()">Đăng nhập</button>
+        <p id="message"></p>
+    </div>
+
+    <script>
+        function login() {
+            let user = document.getElementById("username").value;
+            let pass = document.getElementById("password").value;
+
+            if (user === "thucminh111" && pass === "123456") {
+                window.location.href = "index.html";
+            } else {
+                document.getElementById("message").innerText =
+                    "Sai tên đăng nhập hoặc mật khẩu!";
+            }
+        }
+    </script>
+</body>
+</html>

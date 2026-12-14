@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Personal Notes</title><link rel="stylesheet" href="style.css"></head>
+<body><aside class="sidebar"><h2>✦ Personal Notes</h2><p>Không gian của bạn</p>
+<nav><button data-filter="all" class="active">▦ Tất cả ghi chú</button><button data-filter="pinned">★ Đã ghim</button><button data-filter="study">▤ Học tập</button><button data-filter="personal">♡ Cá nhân</button></nav>
+<div class="side-art"><svg viewBox="0 0 180 120"><rect x="25" y="20" width="125" height="90" rx="12" fill="#c9c1fa"/><path d="M45 45h80M45 62h65M45 79h75" stroke="#fff" stroke-width="6" stroke-linecap="round"/><circle cx="145" cy="20" r="10" fill="#ffd27e"/></svg><p>Ghi lại hôm nay,<br>tiến bộ mỗi ngày.</p></div></aside>
+<main><header><div><small>KHÔNG GIAN LÀM VIỆC</small><h1>Ghi chú của tôi ✦</h1><p>Sắp xếp ý tưởng và việc học theo cách đơn giản.</p></div><button id="add">＋ Tạo ghi chú</button></header>
+<section class="hero"><img src="hinh anh/download.webp" alt="Hình minh họa" class="hero-image">
+<div><small>MỖI NGÀY MỘT CHÚT</small><h2>Ý tưởng nhỏ tạo nên<br><em>thay đổi lớn.</em></h2><p>Lưu lại điều quan trọng để dễ dàng tìm thấy khi cần.</p></div><svg viewBox="0 0 250 170"><rect x="20" y="30" width="130" height="110" rx="14" fill="#fff" transform="rotate(-7 20 30)"/><path d="M48 65h80M50 83h65M52 101h72" stroke="#aab8d8" stroke-width="5" stroke-linecap="round"/><path d="M174 48c0-24 28-35 45-17 14 15 2 33-8 43v18h-24V74c-8-8-13-16-13-26" fill="#ffd27e"/><path d="M188 98h22m-20 8h18" stroke="#8c6b48" stroke-width="4"/></svg></section>
+<section class="stats"><article><b id="total">10</b><span>Tổng ghi chú</span></article><article><b id="pins">2</b><span>Đã ghim</span></article><article><b id="today">2</b><span>Tạo hôm nay</span></article></section>
+<section class="heading"><div><h2>Danh sách ghi chú</h2><p id="result">Những điều bạn đã lưu</p></div><div><input id="search" placeholder="⌕ Tìm ghi chú..."><select id="sort"><option value="new">Mới nhất</option><option value="old">Cũ nhất</option></select></div></section>
+<section id="grid" class="grid"></section><footer>Personal Notes · Bài thực hành CNTT 4.0</footer></main>
+<dialog id="dlg"><form id="form"><div class="dialogtop"><h2 id="dlgtitle">Tạo ghi chú</h2><button type="button" id="close" class="x">×</button></div>
+<label>Tiêu đề</label><input id="title" required maxlength="70" placeholder="Ví dụ: Ôn tập mảng C++">
+<label>Danh mục</label><select id="category"><option value="study">Học tập</option><option value="personal">Cá nhân</option></select>
+<label>Nội dung</label>
+<textarea id="content" rows="5" required
+placeholder="Viết nội dung ghi chú..."></textarea>
+<label>Thêm hình ảnh</label>
+<input
+    type="file"
+    id="images"
+    accept="image/*"
+    multiple
+>
+<div id="imagePreview"></div>
+<div class="actions"><button type="button" id="cancel" class="cancel">Hủy</button><button type="submit">Lưu ghi chú</button></div></form></dialog><div id="toast"></div>
+<script src="app.js"></script></body></html>
